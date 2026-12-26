@@ -6,6 +6,16 @@
 
 `hush` is a single-binary, offline-first CLI & TUI password manager that works natively on **Linux, macOS, and Windows**. Your entire vault—titles, usernames, URLs, tags, notes, custom fields, and passwords—lives inside **one encrypted file** authenticated with **Argon2id + XChaCha20-Poly1305**.
 
+<p align="center">
+  <img src="assets/vault.png" alt="hush main TUI vault view" width="900" />
+</p>
+
+## Screenshots
+
+| Unlock Vault | Offline Health Audit | Password Generator |
+| :---: | :---: | :---: |
+| ![hush unlock screen](assets/unlock.png) | ![hush offline health audit](assets/audit.png) | ![hush password generator](assets/generator.png) |
+
 ---
 
 ## Why hush?
