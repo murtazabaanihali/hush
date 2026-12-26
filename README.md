@@ -41,39 +41,54 @@
 
 Prebuilt binaries are published automatically on every release via [GitHub Releases](https://github.com/murtazabaanihali/hush/releases) (no Rust required).
 
-### Linux
+### One-line install (recommended)
 
+**Linux & macOS** (auto-detects OS + CPU, verifies SHA-256, no `sudo` required):
+```bash
+curl -fsSL https://raw.githubusercontent.com/murtazabaanihali/hush/main/install.sh | sh
+```
+
+**Windows** (PowerShell — verifies SHA-256 and adds to `PATH`):
+```powershell
+irm https://raw.githubusercontent.com/murtazabaanihali/hush/main/install.ps1 | iex
+```
+
+*(Pin a specific version with `HUSH_VERSION=v1.0.0` or custom folder with `HUSH_INSTALL_DIR=/path`.)*
+
+### Manual download
+
+<details>
+<summary>Direct archive commands per OS</summary>
+
+#### Linux
 ```bash
 # x86_64
 curl -fsSL https://github.com/murtazabaanihali/hush/releases/latest/download/hush-x86_64-unknown-linux-gnu.tar.gz \
-  | tar -xz -C /usr/local/bin hush
+  | sudo tar -xz -C /usr/local/bin hush
 
 # ARM64 (aarch64)
 curl -fsSL https://github.com/murtazabaanihali/hush/releases/latest/download/hush-aarch64-unknown-linux-gnu.tar.gz \
-  | tar -xz -C /usr/local/bin hush
+  | sudo tar -xz -C /usr/local/bin hush
 ```
 
-### macOS
-
+#### macOS
 ```bash
 # Apple Silicon (M1–M4)
 curl -fsSL https://github.com/murtazabaanihali/hush/releases/latest/download/hush-aarch64-apple-darwin.tar.gz \
-  | tar -xz -C /usr/local/bin hush
+  | sudo tar -xz -C /usr/local/bin hush
 
 # Intel
 curl -fsSL https://github.com/murtazabaanihali/hush/releases/latest/download/hush-x86_64-apple-darwin.tar.gz \
-  | tar -xz -C /usr/local/bin hush
+  | sudo tar -xz -C /usr/local/bin hush
 ```
 
-### Windows (PowerShell)
-
+#### Windows (PowerShell)
 ```powershell
 irm https://github.com/murtazabaanihali/hush/releases/latest/download/hush-x86_64-pc-windows-msvc.zip -OutFile hush.zip
 Expand-Archive hush.zip -DestinationPath "$env:USERPROFILE\.local\bin" -Force
 Remove-Item hush.zip
 ```
-
-*(Ensure `$env:USERPROFILE\.local\bin` is in your `PATH`, or extract to any folder already in `PATH`.)*
+</details>
 
 ### From source (any OS, requires Rust >= 1.80)
 
