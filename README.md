@@ -10,6 +10,18 @@
   <img src="assets/vault.png" alt="hush main TUI vault view" width="900" />
 </p>
 
+## Intro Video
+
+<p align="center">
+  <a href="assets/hush-intro.mp4">
+    <img src="assets/intro-poster.png" alt="Watch the hush intro video (46s)" width="900" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="assets/hush-intro.mp4"><strong>▶ Watch the 46s intro video</strong></a> · 1080p60 with audio
+</p>
+
 ## Screenshots
 
 | Unlock Vault | Offline Health Audit | Password Generator |
